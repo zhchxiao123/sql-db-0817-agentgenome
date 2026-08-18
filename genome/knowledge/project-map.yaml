@@ -1,11 +1,12 @@
 # 知识地图 L0 根索引:项目是什么、有哪些模块、去哪找它们。
 # 「这个模块怎么跑」属于 modules/<id>/map.yaml;跨模块契约属于 interfaces.yaml。
-version: 1
+version: 2
+updated_at: '2026-08-18T03:39:51.414501Z'
 project:
   name: sql-db-0817-agentgenome
   summary: ''
 modules:
 - id: sql-db-0817
   path: repos/sql-db-0817/
-  summary: ''
+  summary: 空仓库脚手架:git 历史仅一次 Initial commit(b475ec2),工作树只有 13 字节 README.md,无任何业务代码
   map: modules/sql-db-0817/map.yaml
